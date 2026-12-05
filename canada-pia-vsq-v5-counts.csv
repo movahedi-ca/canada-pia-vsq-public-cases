@@ -1,0 +1,101 @@
+case_id,workflow,tier,pia_words,v4_pia_words,target_min,target_max,appendix_questions,appendix_words,appendix_answer_words,full_vsq_questions,full_vsq_words,full_vsq_answer_words,pia_markdown,full_vsq_markdown
+RL-09DB06C,Banking alert delivery,Standard,3861,3861,3000,7500,54,2950,944,218,12525,2731,cases/rl-09db06c-pia-v5.md,vsq/rl-09db06c-vsq-full-v5.md
+RL-07B9B46,Mobile cheque image exception handling,Standard,3874,3874,3000,7500,54,2937,929,218,12519,2715,cases/rl-07b9b46-pia-v5.md,vsq/rl-07b9b46-vsq-full-v5.md
+RL-EB43B7F,Student proof of enrolment verification,Standard,3877,3877,3000,7500,54,2948,951,218,12521,2725,cases/rl-eb43b7f-pia-v5.md,vsq/rl-eb43b7f-vsq-full-v5.md
+RL-447FF8C,Loyalty points reconciliation,Standard,3869,3869,3000,7500,54,2968,952,218,12553,2727,cases/rl-447ff8c-pia-v5.md,vsq/rl-447ff8c-vsq-full-v5.md
+RL-C6745AA,International remittance support,Comprehensive,10774,3859,10000,20000,72,3763,1174,218,12510,2717,cases/rl-c6745aa-pia-v5.md,vsq/rl-c6745aa-vsq-full-v5.md
+RL-5159458,Branch appointment scheduling in Québec,Standard,3891,3891,3000,7500,54,2938,949,218,12528,2728,cases/rl-5159458-pia-v5.md,vsq/rl-5159458-vsq-full-v5.md
+RL-D8B94DB,Digital banking recovery intake,Comprehensive,10715,3864,10000,20000,72,3813,1203,218,12529,2734,cases/rl-d8b94db-pia-v5.md,vsq/rl-d8b94db-vsq-full-v5.md
+RL-F9528A5,Group-benefits receipt routing,Comprehensive,10727,3857,10000,20000,72,3678,1139,218,12085,2677,cases/rl-f9528a5-pia-v5.md,vsq/rl-f9528a5-vsq-full-v5.md
+RL-BF38BC4,Health provider directory feedback,Standard,3854,3854,3000,7500,54,2771,880,218,12092,2677,cases/rl-bf38bc4-pia-v5.md,vsq/rl-bf38bc4-vsq-full-v5.md
+RL-62B71E6,Collision photo intake,Standard,3863,3863,3000,7500,54,2766,868,218,12082,2669,cases/rl-62b71e6-pia-v5.md,vsq/rl-62b71e6-vsq-full-v5.md
+RL-909FBBC,Retirement beneficiary form triage,Standard,3862,3862,3000,7500,54,2787,877,218,12116,2675,cases/rl-909fbbc-pia-v5.md,vsq/rl-909fbbc-vsq-full-v5.md
+RL-D26452C,Home claim updates in Québec,Standard,3878,3878,3000,7500,54,2723,870,218,12087,2675,cases/rl-d26452c-pia-v5.md,vsq/rl-d26452c-vsq-full-v5.md
+RL-2A8065C,Digital insurance quote abandonment support,Standard,3861,3861,3000,7500,54,2772,881,218,12086,2675,cases/rl-2a8065c-pia-v5.md,vsq/rl-2a8065c-vsq-full-v5.md
+RL-45E8900,Surety document intake,Standard,3851,3851,3000,7500,54,2764,866,218,12067,2663,cases/rl-45e8900-pia-v5.md,vsq/rl-45e8900-vsq-full-v5.md
+RL-724F831,Investment document download inquiry,Short form,1619,3828,1500,2500,36,1950,665,218,12340,2643,cases/rl-724f831-pia-v5.md,vsq/rl-724f831-vsq-full-v5.md
+RL-C6E77A0,Group-level conflict-of-interest declarations,Standard,3875,3875,3000,7500,54,2771,897,218,12358,2651,cases/rl-c6e77a0-pia-v5.md,vsq/rl-c6e77a0-vsq-full-v5.md
+RL-9DE3F8F,Verification of business listing contacts,Short form,1642,3885,1500,2500,36,1939,662,218,12389,2643,cases/rl-9de3f8f-pia-v5.md,vsq/rl-9de3f8f-vsq-full-v5.md
+RL-EE69364,Meeting accessibility requests,Standard,3823,3823,3000,7500,54,2749,892,218,12335,2641,cases/rl-ee69364-pia-v5.md,vsq/rl-ee69364-vsq-full-v5.md
+RL-E184E70,Private investment deal-room access register,Standard,3849,3849,3000,7500,54,2784,904,218,12345,2639,cases/rl-e184e70-pia-v5.md,vsq/rl-e184e70-vsq-full-v5.md
+RL-EBB6AF5,Fleet maintenance dispatch,Standard,3841,3841,3000,7500,54,2762,889,218,12361,2660,cases/rl-ebb6af5-pia-v5.md,vsq/rl-ebb6af5-vsq-full-v5.md
+RL-E13CB2E,Convenience-store receipt dispute,Standard,3889,3889,3000,7500,54,2780,896,218,12402,2661,cases/rl-e13cb2e-pia-v5.md,vsq/rl-e13cb2e-vsq-full-v5.md
+RL-0F6CF8E,Delivery complaint handoff,Standard,3857,3857,3000,7500,54,2758,885,218,12358,2652,cases/rl-0f6cf8e-pia-v5.md,vsq/rl-0f6cf8e-vsq-full-v5.md
+RL-097D6B2,Loyalty account merge,Standard,3836,3836,3000,7500,54,2767,893,218,12365,2667,cases/rl-097d6b2-pia-v5.md,vsq/rl-097d6b2-vsq-full-v5.md
+RL-044165F,Loyalty points disputes in Québec,Standard,3871,3871,3000,7500,54,2725,872,218,12368,2662,cases/rl-044165f-pia-v5.md,vsq/rl-044165f-vsq-full-v5.md
+RL-9775F38,Loyalty transaction correction,Standard,3847,3847,3000,7500,54,2754,897,218,12367,2656,cases/rl-9775f38-pia-v5.md,vsq/rl-9775f38-vsq-full-v5.md
+RL-2EA0E60,Online return photo triage,Standard,3848,3848,3000,7500,54,2756,899,218,12366,2662,cases/rl-2ea0e60-pia-v5.md,vsq/rl-2ea0e60-vsq-full-v5.md
+RL-51FB30B,Grocery delivery substitution messages,Standard,3863,3863,3000,7500,54,2781,897,218,12395,2662,cases/rl-51fb30b-pia-v5.md,vsq/rl-51fb30b-vsq-full-v5.md
+RL-EE8EBD6,Special-order pickup in a small community,Standard,3893,3893,3000,7500,54,2723,870,218,12369,2660,cases/rl-ee8ebd6-pia-v5.md,vsq/rl-ee8ebd6-vsq-full-v5.md
+RL-B260983,Franchise customer feedback routing,Standard,3843,3843,3000,7500,54,2768,894,218,12365,2665,cases/rl-b260983-pia-v5.md,vsq/rl-b260983-vsq-full-v5.md
+RL-B39BF72,Specialty-food product inquiry,Short form,1652,3847,1500,2500,36,1951,666,218,12368,2662,cases/rl-b39bf72-pia-v5.md,vsq/rl-b39bf72-vsq-full-v5.md
+RL-DC2D906,Dairy product recall contact intake,Standard,3870,3870,3000,7500,54,2786,906,218,12368,2656,cases/rl-dc2d906-pia-v5.md,vsq/rl-dc2d906-vsq-full-v5.md
+RL-48BF7B1,In-store digital receipt support,Standard,3866,3866,3000,7500,54,2808,886,218,12315,2654,cases/rl-48bf7b1-pia-v5.md,vsq/rl-48bf7b1-vsq-full-v5.md
+RL-DBE0FCE,Vertical software support attachment intake,Standard,3837,3837,3000,7500,54,2782,860,218,12314,2627,cases/rl-dbe0fce-pia-v5.md,vsq/rl-dbe0fce-vsq-full-v5.md
+RL-B773529,Delivery proof exception review,Standard,3885,3885,3000,7500,54,2814,882,218,12373,2638,cases/rl-b773529-pia-v5.md,vsq/rl-b773529-vsq-full-v5.md
+RL-76790AB,Emergency contact test for field teams,Standard,3876,3876,3000,7500,54,2826,898,218,12347,2641,cases/rl-76790ab-pia-v5.md,vsq/rl-76790ab-vsq-full-v5.md
+RL-D97654E,Document retention export verification,Standard,3886,3886,3000,7500,54,2796,891,218,12356,2651,cases/rl-d97654e-pia-v5.md,vsq/rl-d97654e-vsq-full-v5.md
+RL-B6B69BC,Managed-service change ticket redaction,Comprehensive,10819,3865,10000,20000,72,4045,1222,218,12551,2734,cases/rl-b6b69bc-pia-v5.md,vsq/rl-b6b69bc-vsq-full-v5.md
+RL-5F1D60E,Supply chain planning roster import,Standard,3842,3842,3000,7500,54,2786,864,218,12318,2634,cases/rl-5f1d60e-pia-v5.md,vsq/rl-5f1d60e-vsq-full-v5.md
+RL-686EFFB,Retail POS support session,Standard,3879,3879,3000,7500,54,2809,887,218,12311,2655,cases/rl-686effb-pia-v5.md,vsq/rl-686effb-vsq-full-v5.md
+RL-974BBEB,Legal research workspace support,Standard,3853,3853,3000,7500,54,2757,856,218,12334,2634,cases/rl-974bbeb-pia-v5.md,vsq/rl-974bbeb-vsq-full-v5.md
+RL-BD2F5CA,Technical training credential registry,Standard,3845,3845,3000,7500,54,2785,863,218,12322,2630,cases/rl-bd2f5ca-pia-v5.md,vsq/rl-bd2f5ca-vsq-full-v5.md
+RL-606BFA8,Accessible support callback intake,Standard,3845,3845,3000,7500,54,2776,892,218,12370,2640,cases/rl-606bfa8-pia-v5.md,vsq/rl-606bfa8-vsq-full-v5.md
+RL-9DC1BA7,Roaming billing clarification,Standard,3841,3841,3000,7500,54,2719,866,218,12338,2636,cases/rl-9dc1ba7-pia-v5.md,vsq/rl-9dc1ba7-vsq-full-v5.md
+RL-A39D3AE,Home internet installation scheduling,Standard,3865,3865,3000,7500,54,2760,903,218,12363,2654,cases/rl-a39d3ae-pia-v5.md,vsq/rl-a39d3ae-vsq-full-v5.md
+RL-994844D,Bilingual telecom service transfer,Standard,3872,3872,3000,7500,54,2724,871,218,12347,2641,cases/rl-994844d-pia-v5.md,vsq/rl-994844d-vsq-full-v5.md
+RL-BF22C00,Aggregation of accessibility preferences across utilities,Standard,3871,3871,3000,7500,54,2775,891,218,12371,2646,cases/rl-bf22c00-pia-v5.md,vsq/rl-bf22c00-vsq-full-v5.md
+RL-AC2743F,Electricity payment arrangement callback,Standard,3831,3831,3000,7500,54,2767,893,218,12347,2656,cases/rl-ac2743f-pia-v5.md,vsq/rl-ac2743f-vsq-full-v5.md
+RL-0007525,Outage notification subscription,Standard,3841,3841,3000,7500,54,2758,885,218,12335,2643,cases/rl-0007525-pia-v5.md,vsq/rl-0007525-vsq-full-v5.md
+RL-EF4E17D,Power generation contractor safety induction,Standard,3859,3859,3000,7500,54,2753,896,218,12348,2653,cases/rl-ef4e17d-pia-v5.md,vsq/rl-ef4e17d-vsq-full-v5.md
+RL-4C0240F,Utility meter-access rescheduling,Standard,3873,3873,3000,7500,54,2770,896,218,12362,2664,cases/rl-4c0240f-pia-v5.md,vsq/rl-4c0240f-vsq-full-v5.md
+RL-08C0105,Modular workforce housing booking,Standard,3841,3841,3000,7500,54,2781,897,218,12373,2652,cases/rl-08c0105-pia-v5.md,vsq/rl-08c0105-vsq-full-v5.md
+RL-F1E1261,Offshore wind training exchange,Standard,3837,3837,3000,7500,54,2718,865,218,12333,2644,cases/rl-f1e1261-pia-v5.md,vsq/rl-f1e1261-vsq-full-v5.md
+RL-6ACD9E9,Utility account alert preference migration,Standard,3842,3842,3000,7500,54,2778,894,218,12366,2649,cases/rl-6acd9e9-pia-v5.md,vsq/rl-6acd9e9-vsq-full-v5.md
+RL-ADF6C08,Witness intake for a site incident,Standard,3841,3841,3000,7500,54,2768,894,218,12343,2656,cases/rl-adf6c08-pia-v5.md,vsq/rl-adf6c08-vsq-full-v5.md
+RL-0B2F794,Gas service appointment safety notes,Standard,3847,3847,3000,7500,54,2786,906,218,12347,2647,cases/rl-0b2f794-pia-v5.md,vsq/rl-0b2f794-vsq-full-v5.md
+RL-FDF6FFA,Contractor shuttle roster,Standard,3850,3850,3000,7500,54,2756,899,218,12362,2655,cases/rl-fdf6ffa-pia-v5.md,vsq/rl-fdf6ffa-vsq-full-v5.md
+RL-219690F,Fuel rewards receipt support,Standard,3860,3860,3000,7500,54,2768,904,218,12352,2654,cases/rl-219690f-pia-v5.md,vsq/rl-219690f-vsq-full-v5.md
+RL-6566830,Pipeline landowner meeting bookings,Standard,3861,3861,3000,7500,54,2722,869,218,12343,2646,cases/rl-6566830-pia-v5.md,vsq/rl-6566830-vsq-full-v5.md
+RL-37BD0F5,Fit-for-duty handoff for site training,Standard,3855,3855,3000,7500,54,2757,884,218,12345,2645,cases/rl-37bd0f5-pia-v5.md,vsq/rl-37bd0f5-vsq-full-v5.md
+RL-FBB6991,Gas facility visitor credential,Standard,3831,3831,3000,7500,54,2752,895,218,12340,2648,cases/rl-fbb6991-pia-v5.md,vsq/rl-fbb6991-vsq-full-v5.md
+RL-53CE5FF,Refining contractor document expiration,Standard,3845,3845,3000,7500,54,2777,893,218,12367,2648,cases/rl-53ce5ff-pia-v5.md,vsq/rl-53ce5ff-vsq-full-v5.md
+RL-6C6D7D7,Upstream supplier contact directory,Standard,3845,3845,3000,7500,54,2771,897,218,12355,2663,cases/rl-6c6d7d7-pia-v5.md,vsq/rl-6c6d7d7-vsq-full-v5.md
+RL-6A9B2DF,Pipeline land inquiry deduplication,Standard,3866,3866,3000,7500,54,2723,870,218,12343,2644,cases/rl-6a9b2df-pia-v5.md,vsq/rl-6a9b2df-vsq-full-v5.md
+RL-C6C01E1,Gas infrastructure vendor orientation booking,Short form,1646,3851,1500,2500,36,1958,661,218,12343,2651,cases/rl-c6c01e1-pia-v5.md,vsq/rl-c6c01e1-vsq-full-v5.md
+RL-9A7A355,Marine terminal visitor credential expiry,Standard,3853,3853,3000,7500,54,2784,904,218,12351,2649,cases/rl-9a7a355-pia-v5.md,vsq/rl-9a7a355-vsq-full-v5.md
+RL-340E422,Mine visitor muster roster,Standard,3833,3833,3000,7500,54,2784,904,218,12348,2649,cases/rl-340e422-pia-v5.md,vsq/rl-340e422-vsq-full-v5.md
+RL-BFFC040,Booking interviews for diligence,Short form,1635,3833,1500,2500,36,1941,660,218,12345,2655,cases/rl-bffc040-pia-v5.md,vsq/rl-bffc040-vsq-full-v5.md
+RL-BA12399,Supplier code training attestations,Short form,1621,3843,1500,2500,36,1927,646,218,12332,2643,cases/rl-ba12399-pia-v5.md,vsq/rl-ba12399-vsq-full-v5.md
+RL-ED8B438,Notices to royalty counterparties,Short form,1626,3848,1500,2500,36,1963,666,218,12349,2651,cases/rl-ed8b438-pia-v5.md,vsq/rl-ed8b438-vsq-full-v5.md
+RL-99A14B0,Callout roster for a restricted site,Standard,3858,3858,3000,7500,54,2781,897,218,12374,2652,cases/rl-99a14b0-pia-v5.md,vsq/rl-99a14b0-vsq-full-v5.md
+RL-3DB6CF7,Separation of mining workforce training records,Standard,3889,3889,3000,7500,54,2724,871,218,12360,2652,cases/rl-3db6cf7-pia-v5.md,vsq/rl-3db6cf7-vsq-full-v5.md
+RL-B1A11ED,Exploration project consultation scheduling,Standard,3858,3858,3000,7500,54,2770,906,218,12361,2661,cases/rl-b1a11ed-pia-v5.md,vsq/rl-b1a11ed-vsq-full-v5.md
+RL-3BE4AEA,Mine office shift transport exceptions,Standard,3859,3859,3000,7500,54,2757,900,218,12354,2657,cases/rl-3be4aea-pia-v5.md,vsq/rl-3be4aea-vsq-full-v5.md
+RL-2F4D994,Supplier incident intake for an industrial operation,Standard,3864,3864,3000,7500,54,2770,896,218,12354,2659,cases/rl-2f4d994-pia-v5.md,vsq/rl-2f4d994-vsq-full-v5.md
+RL-0970B10,Mine contractor confined-space training file,Standard,3822,3822,3000,7500,54,2757,884,218,12319,2635,cases/rl-0970b10-pia-v5.md,vsq/rl-0970b10-vsq-full-v5.md
+RL-C5C13FD,Joint-venture document request routing,Standard,3860,3860,3000,7500,54,2722,869,218,12340,2644,cases/rl-c5c13fd-pia-v5.md,vsq/rl-c5c13fd-vsq-full-v5.md
+RL-92FF379,Seasonal contractor readiness roster,Standard,3829,3829,3000,7500,54,2750,893,218,12333,2648,cases/rl-92ff379-pia-v5.md,vsq/rl-92ff379-vsq-full-v5.md
+RL-376A078,Community event contact intake in Québec,Standard,3872,3872,3000,7500,54,2764,900,218,12350,2651,cases/rl-376a078-pia-v5.md,vsq/rl-376a078-vsq-full-v5.md
+RL-9F3591C,Cross-border rail shipment contact escalation,Comprehensive,10718,3874,10000,20000,72,3642,1122,218,12351,2643,cases/rl-9f3591c-pia-v5.md,vsq/rl-9f3591c-vsq-full-v5.md
+RL-4ECE6A6,Shipment API support credential intake,Standard,3858,3858,3000,7500,54,2787,869,218,12353,2641,cases/rl-4ece6a6-pia-v5.md,vsq/rl-4ece6a6-vsq-full-v5.md
+RL-8BBEB52,Less-than-truckload delivery signature exception,Standard,3839,3839,3000,7500,54,2792,881,218,12354,2646,cases/rl-8bbeb52-pia-v5.md,vsq/rl-8bbeb52-vsq-full-v5.md
+RL-4630488,Passenger accessibility handoff,Comprehensive,10703,3869,10000,20000,72,3637,1117,218,12361,2642,cases/rl-4630488-pia-v5.md,vsq/rl-4630488-vsq-full-v5.md
+RL-B53C419,Warehouse pickup identity confirmation,Standard,3839,3839,3000,7500,54,2783,903,218,12346,2639,cases/rl-b53c419-pia-v5.md,vsq/rl-b53c419-vsq-full-v5.md
+RL-971A8DF,Overnight air cargo exception notice,Standard,3858,3858,3000,7500,54,2807,877,218,12383,2644,cases/rl-971a8df-pia-v5.md,vsq/rl-971a8df-vsq-full-v5.md
+RL-A634C17,Regional flight disruption callout,Standard,3861,3861,3000,7500,54,2811,886,218,12358,2643,cases/rl-a634c17-pia-v5.md,vsq/rl-a634c17-vsq-full-v5.md
+RL-09E42E3,Farm advisory appointment scheduling,Short form,1629,3848,1500,2500,36,1943,659,218,12341,2647,cases/rl-09e42e3-pia-v5.md,vsq/rl-09e42e3-vsq-full-v5.md
+RL-03A89EC,Aerospace manufacturing supplier contact triage,Short form,1631,3857,1500,2500,36,1931,650,218,12351,2650,cases/rl-03a89ec-pia-v5.md,vsq/rl-03a89ec-vsq-full-v5.md
+RL-3DDAE8A,Business aircraft maintenance appointment,Standard,3872,3872,3000,7500,54,2783,899,218,12375,2654,cases/rl-3ddae8a-pia-v5.md,vsq/rl-3ddae8a-vsq-full-v5.md
+RL-39BDBC4,Manufacturing safety training refresher,Standard,3852,3852,3000,7500,54,2769,895,218,12357,2662,cases/rl-39bdbc4-pia-v5.md,vsq/rl-39bdbc4-vsq-full-v5.md
+RL-43E641C,Packaging sample dispatch contact intake,Standard,3854,3854,3000,7500,54,2756,899,218,12349,2653,cases/rl-43e641c-pia-v5.md,vsq/rl-43e641c-vsq-full-v5.md
+RL-9F62422,Heavy equipment rental operator callback,Standard,3878,3878,3000,7500,54,2770,906,218,12361,2657,cases/rl-9f62422-pia-v5.md,vsq/rl-9f62422-vsq-full-v5.md
+RL-0F02982,Worker feedback survey distribution,Standard,3849,3849,3000,7500,54,2766,902,218,12345,2652,cases/rl-0f02982-pia-v5.md,vsq/rl-0f02982-vsq-full-v5.md
+RL-FE23F03,Pilot simulator completion evidence,Standard,3844,3844,3000,7500,54,2754,897,218,12342,2653,cases/rl-fe23f03-pia-v5.md,vsq/rl-fe23f03-vsq-full-v5.md
+RL-9E2E1EC,Transportation planning accessibility survey,Standard,3851,3851,3000,7500,54,2779,895,218,12372,2650,cases/rl-9e2e1ec-pia-v5.md,vsq/rl-9e2e1ec-vsq-full-v5.md
+RL-BAA1EE8,Appointment scheduling for regulated industrial training,Standard,3848,3848,3000,7500,54,2757,884,218,12336,2645,cases/rl-baa1ee8-pia-v5.md,vsq/rl-baa1ee8-vsq-full-v5.md
+RL-57D2655,Water project consultation contact management,Standard,3873,3873,3000,7500,54,2727,874,218,12352,2651,cases/rl-57d2655-pia-v5.md,vsq/rl-57d2655-vsq-full-v5.md
+RL-6A142EF,Utility excavation resident appointment,Standard,3870,3870,3000,7500,54,2787,907,218,12362,2655,cases/rl-6a142ef-pia-v5.md,vsq/rl-6a142ef-vsq-full-v5.md
+RL-6B22CB9,Civil site orientation file,Short form,1626,3848,1500,2500,36,1942,661,218,12355,2660,cases/rl-6b22cb9-pia-v5.md,vsq/rl-6b22cb9-vsq-full-v5.md
+RL-94BFB7C,Long-term care family contact preference update,Comprehensive,10727,3847,10000,20000,72,3657,1112,218,12335,2635,cases/rl-94bfb7c-pia-v5.md,vsq/rl-94bfb7c-vsq-full-v5.md
+RL-08EA233,Senior living visit check-in,Standard,3845,3845,3000,7500,54,2792,867,218,12337,2642,cases/rl-08ea233-pia-v5.md,vsq/rl-08ea233-vsq-full-v5.md
